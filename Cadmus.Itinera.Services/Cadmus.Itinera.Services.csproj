@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFramework>net10.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
 		<IncludeSymbols>true</IncludeSymbols>
 		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
 		<Nullable>enable</Nullable>
@@ -13,9 +13,9 @@
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
 		<PackageTags>Cadmus;itinera</PackageTags>
-		<Version>9.0.4</Version>
-		<FileVersion>9.0.4</FileVersion>
-		<AssemblyVersion>9.0.4</AssemblyVersion>
+		<Version>10.0.0</Version>
+		<FileVersion>10.0.0</FileVersion>
+		<AssemblyVersion>10.0.0</AssemblyVersion>
 		<DebugType>portable</DebugType>
 		<DebugSymbols>true</DebugSymbols>
 		<!-- SourceLink-related -->
@@ -30,15 +30,15 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cadmus.Core" Version="16.0.7" />
-		<PackageReference Include="Cadmus.General.Parts" Version="16.0.7" />
-		<PackageReference Include="Cadmus.Mongo" Version="16.0.7" />
-		<PackageReference Include="Cadmus.Philology.Parts" Version="16.0.7" />
-		<PackageReference Include="Cadmus.Seed.Codicology.Parts" Version="9.0.8" />
-		<PackageReference Include="Cadmus.Seed.General.Parts" Version="16.0.7" />
-		<PackageReference Include="Cadmus.Seed.Geo.Parts" Version="6.0.6" />
-		<PackageReference Include="Cadmus.Seed.Philology.Parts" Version="16.0.7" />
-		<PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" Version="10.0.401" />
+		<PackageReference Include="Cadmus.Core" Version="18.0.0" />
+		<PackageReference Include="Cadmus.General.Parts" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Mongo" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Philology.Parts" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Seed.Codicology.Parts" Version="10.0.0" />
+		<PackageReference Include="Cadmus.Seed.General.Parts" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Seed.Geo.Parts" Version="7.0.0" />
+		<PackageReference Include="Cadmus.Seed.Philology.Parts" Version="18.0.0" />
+		<PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" Version="11.0.100" />
 	</ItemGroup>
 
 	<ItemGroup>
