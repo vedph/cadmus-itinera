@@ -31,10 +31,10 @@
 
 	<ItemGroup>
 		<PackageReference Include="Cadmus.Codicology.Parts" Version="10.0.0" />
-		<PackageReference Include="Cadmus.Core" Version="18.0.0" />
-		<PackageReference Include="Cadmus.Mat.Bricks" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Core" Version="18.1.2" />
+		<PackageReference Include="Cadmus.Mat.Bricks" Version="18.1.2" />
 		<PackageReference Include="Cadmus.Prosopa.Bricks" Version="1.0.0" />
-		<PackageReference Include="Cadmus.Refs.Bricks" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Refs.Bricks" Version="18.1.2" />
 		<PackageReference Include="Fusi.Antiquity" Version="7.0.1" />
 		<PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" Version="11.0.100" />
 	</ItemGroup>

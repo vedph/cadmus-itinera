@@ -30,14 +30,14 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cadmus.Core" Version="18.0.0" />
-		<PackageReference Include="Cadmus.General.Parts" Version="18.0.0" />
-		<PackageReference Include="Cadmus.Mongo" Version="18.0.0" />
-		<PackageReference Include="Cadmus.Philology.Parts" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Core" Version="18.1.2" />
+		<PackageReference Include="Cadmus.General.Parts" Version="18.1.2" />
+		<PackageReference Include="Cadmus.Mongo" Version="18.1.2" />
+		<PackageReference Include="Cadmus.Philology.Parts" Version="18.1.2" />
 		<PackageReference Include="Cadmus.Seed.Codicology.Parts" Version="10.0.0" />
-		<PackageReference Include="Cadmus.Seed.General.Parts" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Seed.General.Parts" Version="18.1.2" />
 		<PackageReference Include="Cadmus.Seed.Geo.Parts" Version="7.0.0" />
-		<PackageReference Include="Cadmus.Seed.Philology.Parts" Version="18.0.0" />
+		<PackageReference Include="Cadmus.Seed.Philology.Parts" Version="18.1.2" />
 		<PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" Version="11.0.100" />
 	</ItemGroup>
 

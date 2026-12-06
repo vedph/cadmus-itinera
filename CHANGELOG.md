@@ -1,5 +1,9 @@
 # History
 
+## 10.0.1
+
+- 2026-12-06: updated packages.
+
 ## 10.0.0
 
 - 2026-11-14: ⚠️ upgraded to .NET 11.
