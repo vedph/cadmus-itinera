@@ -1,0 +1,64 @@
+{
+  "parts": {
+    "it.vedph.itinera.chronotopics": {},
+    "it.vedph.itinera.cod-loci": {
+      "thesauriIds": [
+        "cod-loci",
+        "cod-image-types"
+      ]
+    },
+    "it.vedph.itinera.cod-poem-ranges": {
+      "thesauriIds": [
+        "cod-poem-range-sort-types",
+        "cod-poem-range-layouts",
+        "cod-poem-range-tags"
+      ]
+    },
+    "it.vedph.itinera.letter-info": {},
+    "it.vedph.itinera.literary-work-info": {
+      "thesauriIds": [
+        "literary-work-languages",
+        "literary-work-genres",
+        "literary-work-metres",
+        "asserted-id-scopes",
+        "asserted-id-tags",
+        "assertion-tags",
+        "doc-reference-types",
+        "doc-reference-tags"
+      ]
+    },
+    "it.vedph.itinera.person-info": {
+      "thesauriIds": [
+        "person-sex"
+      ]
+    },
+    "it.vedph.itinera.person-works": {
+      "thesauriIds": [
+        "assertion-tags",
+        "doc-reference-types",
+        "doc-reference-tags"
+      ]
+    },
+    "it.vedph.itinera.referenced-texts": {
+      "thesauriIds": [
+        "related-text-types",
+        "asserted-id-scopes",
+        "asserted-id-tags",
+        "assertion-tags",
+        "doc-reference-types",
+        "doc-reference-tags"
+      ]
+    },
+    "it.vedph.itinera.related-persons": {
+      "thesauriIds": [
+        "related-person-types",
+        "asserted-id-scopes",
+        "asserted-id-tags",
+        "assertion-tags",
+        "doc-reference-types",
+        "doc-reference-tags"
+      ]
+    },
+    "it.vedph.itinera.witnesses": {}
+  }
+}
